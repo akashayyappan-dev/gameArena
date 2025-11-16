@@ -1,0 +1,23 @@
+.game-card {
+  background-color: #1a1a1d;
+  padding: 15px;
+  border-radius: 10px;
+  color: #fff;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.game-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.game-card:hover {
+  transform: scale(1.05);
+}
+
+.game-card a {
+  text-decoration: none;
+  color: #00d4ff;
+  font-weight: bold;
+}

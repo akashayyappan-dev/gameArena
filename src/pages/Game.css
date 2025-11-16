@@ -1,0 +1,12 @@
+.gameBlocks {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  padding: 50px;
+  color: #aaa;
+}

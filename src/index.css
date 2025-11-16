@@ -1,0 +1,20 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body
+{
+  background-color: #242424;
+  color: #F1F1F1;  
+}
+.categoryBlock {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px; /* space between items */
+  padding: 16px;
+}
+.wrapper{
+  margin-top: 10px;
+}

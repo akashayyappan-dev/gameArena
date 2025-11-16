@@ -1,0 +1,15 @@
+.eachCategory {
+  height: 120px; /* Set a consistent height */
+  display: flex;
+  align-items: center; /* Vertical center */
+  justify-content: center; /* Horizontal center */
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #fff;
+  word-wrap: break-word;
+
+  cursor: pointer;
+  text-decoration: none;
+}
